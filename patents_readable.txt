@@ -1,5 +1,5 @@
 PATENT MONITOR — TECH VIGILANCE R&D
-Last updated : 2026-11-23
+Last updated : 2026-11-30
 Total patents: 500
 
 ============================================================
@@ -15,6 +15,30 @@ IPC        :
 SCORE      : 100
 LINK       : https://worldwide.espacenet.com/patent/search?q=UA162983U
 ABSTRACT   : Method for producing non-alcoholic carbonated drink with lavender and berries. To prepare the drink, a combination of natural plant-based ingredients is used: dried lavender, fresh mint, lemon juice, berry puree, and a natural sweetener, where all ingredients are mixed with filtered water and carbonated with carbon dioxide (CO2), in the following ratio, per 1 liter of drink:  dried lavender 1 g fresh mint 6-10 g lemon juice 80-100 ml topinambour syrup as a natural sweetener 30-40 ml berry puree 
+
+---
+
+TITLE      : CONCENTRATED PROTEIN COMPOSITION
+PATENT     : WO2026246797A1  [WO]  PENDING
+ASSIGNEE   : SHAKLEE CORP [US]; SHAKLEE CORPORATION
+INVENTORS  : BARNETT ROGER [US]; BARRETT ERIN [US]; WANG HONG [US] et al.
+FILED      : 2026-05-22   PUB: 2026-11-26
+IPC        : A23L
+SCORE      : 88
+LINK       : https://worldwide.espacenet.com/patent/search?q=WO2026246797A1
+ABSTRACT   : Disclosed herein are liquid beverage compositions that include a high concentration of at least one protein.
+
+---
+
+TITLE      : AN ELECTRONIC WEARABLE RING WITH OVERMOLDED ENCAPSULATION
+PATENT     : WO2026244567A1  [WO]  PENDING
+ASSIGNEE   : ULTRAHUMAN HEALTHCARE PRIVATE LTD [IN]; ULTRAHUMAN HEALTHCARE PRIVATE LIMITED
+INVENTORS  : NAMDEO YOGANSH [IN]; JAYAN ANOOP [IN]; POONTHOTATHIL SREERAGH [IN] et al.
+FILED      : 2026-05-18   PUB: 2026-11-26
+IPC        : A44C, G06F, G06K, H01R
+SCORE      : 88
+LINK       : https://worldwide.espacenet.com/patent/search?q=WO2026244567A1
+ABSTRACT   : The present disclosure discloses an electronic wearable ring (100) with an over-molded encapsulation The electronic wearable ring (100) comprises a ring body (104) defining an internal cavity. The wearable ring (100) further comprises an assembly disposed within the internal cavity of the ring body. The assembly further comprises one or more sensors disposed in a printed circuit board (PCB) (102-1) and a power source (102-2). There is further provided an over-molded encapsulation layer (108) int
 
 ---
 
@@ -895,6 +919,18 @@ ABSTRACT   : This electronic device may include a display panel. The display pan
 
 ---
 
+TITLE      : Triple-Phase Fermentation Process for Preparing Plant-Based Synbiotic Paneer
+PATENT     : US20260372332A1  [US]  PENDING
+ASSIGNEE   : SAINI PARAMBIR SINGH [US]; Saini Parambir Singh
+INVENTORS  : SAINI PARAMBIR SINGH [US]; Saini, Parambir Singh
+FILED      : 2025-05-20   PUB: 2026-11-26
+IPC        : A23C, A23J, C12N
+SCORE      : 76
+LINK       : https://worldwide.espacenet.com/patent/search?q=US20260372332A1
+ABSTRACT   : [0000]    The invention relates to a novel method for producing plant-based synbiotic paneer (the formulation referred to as Plantishh Paneer) using a triple-phase fermentation process. This method improves the texture, flavor, and probiotic profile of the final product while mimicking traditional dairy paneer. The triple-phase approach includes lactic fermentation, enzymatic structuring, and prebiotic integration, resulting in a gut-friendly, structured, and clean-label plant-based alternative 
+
+---
+
 TITLE      : MICROBIOME-CERIA NANOCOMPOSITIONS AND METHODS FOR USE THEREOF
 PATENT     : US20260355234A1  [US]  PENDING
 ASSIGNEE   : UNIV OF CENTRAL FLORIDA RESEARCH FOUNDATION INC [US]; University of Central Florida Research Foundation, Inc.
@@ -1495,30 +1531,6 @@ ABSTRACT   : A method for preparing nuruk, includes: (a) kneading a mixture of w
 
 ---
 
-TITLE      : A FUNCTIONAL FERMENTED EXTRACT TO ALLEVIATE HANGOVER AND A PROCESS FOR THE PREPARATION THEREOF
-PATENT     : WO2026163212A1  [WO]  PENDING
-ASSIGNEE   : PRARAS BIOSCIENCES PVT LTD [IN]; JEIVA ADVISORY INDIA [IN]; PRARAS BIOSCIENCES PVT LTD et al.
-INVENTORS  : SATTUR AVINASH PRAHLAD [IN]; SATTUR, Avinash Prahlad
-FILED      : 2025-01-30   PUB: 2026-08-06
-IPC        : A23L, A61K, A61P
-SCORE      : 76
-LINK       : https://worldwide.espacenet.com/patent/search?q=WO2026163212A1
-ABSTRACT   : The present invention provides a functional fermented extract product to alleviate alcohol hangovers and a process for its preparation. The invention provides a process for the preparation of a proprietary, targeted fermented extract, wherein the process comprises steps of preparing a specialized and proprietary broth medium for precision fermentation by a strain of yeast designed specifically to give the desired unique and uncommon peptides in the fermented culture broth. The invention also pro
-
----
-
-TITLE      : A METHOD FOR FERMENTING COCOA PULP AND/OR COCOA BEANS AND COCOA PRODUCT THUS OBTAINED, A FERMENTING DEVICE AND ITS USE
-PATENT     : WO2026162592A1  [WO]  PENDING
-ASSIGNEE   : BARRY CALLEBAUT AG [CH]; BARRY CALLEBAUT AG
-INVENTORS  : CORNO MARCELLO [CH]; ANTONIALI PAOLO [IT]; CORNO, Marcello et al.
-FILED      : 2026-01-28   PUB: 2026-08-06
-IPC        : A23G
-SCORE      : 76
-LINK       : https://worldwide.espacenet.com/patent/search?q=WO2026162592A1
-ABSTRACT   : A method for fermenting cocoa pulp, said method comprising the steps of providing at least one starter culture of a yeast, said yeast being Saccharomyces cerevisiae; providing cocoa pulp; mixing said starter culture with said cocoa pulp within a reactor to obtain a mixture and fermenting said mixture under anaerobic conditions to obtain said fermented cocoa pulp. Also described, is a fermenting device and its use.
-
----
-
 ============================================================
 DOMAIN: Materias Primas Alternativas
 ============================================================
@@ -1756,6 +1768,186 @@ IPC        : B01J, C10L
 SCORE      : 100
 LINK       : https://worldwide.espacenet.com/patent/search?q=HRUM20250075U2
 ABSTRACT   : The present application relates to a chamber for the production of methane hydrates under laboratory conditions, which relates to the field of heat-pressure treatment of methane into a solid called methane hydrate. The chamber (17) consists of several components, namely control flasks (1), a cylindrical high-pressure connector with side elbows (2), a T-adapter (3) with a pressure gauge (18), a long connecting pipe (4), a short connecting pipe (5) with a pressure gauge (18), a check valve (6) and
+
+---
+
+TITLE      : FERMENTED BEER-FLAVORED BEVERAGE AND METHOD FOR PRODUCING FERMENTED BEER-FLAVORED BEVERAGE
+PATENT     : WO2026244966A1  [WO]  PENDING
+ASSIGNEE   : ASAHI BREWERIES LTD [JP]; アサヒビール株式会社
+INVENTORS  : YAMAMOTO AKANE [JP]; OKADA KEISUKE [JP]; INADA MIKIO [JP] et al.
+FILED      : 2026-03-19   PUB: 2026-11-26
+IPC        : C12C, C12G
+SCORE      : 88
+LINK       : https://worldwide.espacenet.com/patent/search?q=WO2026244966A1
+ABSTRACT   : The present invention addresses the problem of providing a fermented beer-flavored beverage in which sweetness and sourness are balanced and which has excellent similarity to beer and drinkability. The problem is solved by a fermented beer-flavored beverage exhibiting: a mass ratio of total amount of mono-, di- and trisaccharides to the amount of alcohol, as represented by the formula total concentration (mg/ml) of mono-, di- and trisaccharides / {alcohol concentration (w/w%)×10}, of 0.15-0.9; a
+
+---
+
+TITLE      : FERMENTED BEER-TASTE BEVERAGE AND METHOD FOR PRODUCING FERMENTED BEER-TASTE BEVERAGE
+PATENT     : WO2026244964A1  [WO]  PENDING
+ASSIGNEE   : ASAHI GROUP HOLDINGS LTD [JP]; ASAHI BREWERIES LTD [JP]; アサヒグループホールディングス株式会社 et al.
+INVENTORS  : YAMAMOTO AKANE [JP]; OKADA KEISUKE [JP]; INADA MIKIO [JP] et al.
+FILED      : 2026-03-19   PUB: 2026-11-26
+IPC        : C12C, C12G
+SCORE      : 88
+LINK       : https://worldwide.espacenet.com/patent/search?q=WO2026244964A1
+ABSTRACT   : The present invention addresses the problem of providing a fermented beer-taste beverage having improved richness and sharpness. The solution to the problem is a fermented beer-taste beverage having a mass ratio of the total amount of mono- to trisaccharides and the amount of extract, represented by the formula total concentration of mono- to trisaccharides (mg/ml)/{true extract concentration (mass%)×10}, of 0.35-1.0 and a true extract concentration of 5 mass% or less.
+
+---
+
+TITLE      : COMBINED FORMULATION FOR INORGANIC AND ORGANIC WATER-BASED INKS WITH GAS, GREASE, AND AROMA BARRIER PROPERTIES FOR FOOD, PHARMACEUTICAL, PERSONAL CARE AND HYGIENE, AND CLEANING PACKAGING, APPLICABLE BY ROTOGRAVURE AND FLEXOGRAPHIC PRINTERS
+PATENT     : WO2026241818A1  [WO]  PENDING
+ASSIGNEE   : ASCOLI NETO MIGUEL [BR]; ASCOLI NETO, Miguel
+INVENTORS  : ASCOLI NETO MIGUEL [BR]; SILVA CASTRO MAURÍCIO [BR]; ASCOLI NETO, Miguel et al.
+FILED      : 2025-06-26   PUB: 2026-11-26
+IPC        : C09D
+SCORE      : 88
+LINK       : https://worldwide.espacenet.com/patent/search?q=WO2026241818A1
+ABSTRACT   : The present invention relates to a line of water-based inks providing a barrier against oxygen, grease, and gases, developed for the flexible packaging industry. These water-based inks are designed to provide effective barriers against oxygen, grease, and aroma, ensuring product quality and safety, as well as being more sustainable and environmentally friendly and contributing to the circular economy. They also offer benefits such as reduced volatile solvent emissions, lower cost in use, and a s
+
+---
+
+TITLE      : FOLDABLE INSULATED PACKAGING PANEL, PACKAGING SYSTEM AND METHOD FOR TRANSPORTING PERISHABLE GOODS
+PATENT     : WO2026246843A1  [WO]  PENDING
+ASSIGNEE   : LABORATORY CORP OF AMERICA HOLDINGS [US]; SCHAFF ULRICH; PEEVLER MITCHELL et al.
+INVENTORS  : SCHAFF ULRICH [US]; PEEVLER MITCHELL [US]; SCHAFF, Ulrich et al.
+FILED      : 2026-05-22   PUB: 2026-11-26
+IPC        : B65D
+SCORE      : 88
+LINK       : https://worldwide.espacenet.com/patent/search?q=WO2026246843A1
+ABSTRACT   : Insulated packaging systems and method are provided for protecting perishable goods from extreme temperatures. In certain embodiments, the packaging includes one or more relatively rigid insulating panels, such as vacuum insulated panels (102), laminated with one or more relatively flexible foam layers (104) to form a foldable insulated panel (100) configured to enclose a payload. The packaging may be folded for shipment and unfolded to reduce volume for return transport and reuse. In some embod
+
+---
+
+TITLE      : ACTIVE MULTIFUNCTIONAL PACKAGING FOR FRESHNESS
+PATENT     : WO2026246413A2  [WO]  PENDING
+ASSIGNEE   : S C JOHNSON & SON INC [US]; S. C. JOHNSON & SON, INC.
+INVENTORS  : DECARLO STACEY M [US]; ZIMMERMAN DANIEL P [US]; PORCHIA JOSE [US] et al.
+FILED      : 2026-05-19   PUB: 2026-11-26
+IPC        : B65D
+SCORE      : 88
+LINK       : https://worldwide.espacenet.com/patent/search?q=WO2026246413A2
+ABSTRACT   : The present disclosure provides a packaging product that includes a wall that at least partially defines a receptacle that is configured to receive an item. The packaging product includes an additive that is incorporated into at least a portion of the wall. The additive includes at least a first and a second active agent. The active agents are configured to be released into the receptacle. The first active agent includes an antibacterial, an antioxidant, an antifungal, or an enzymatic inhibitor.
+
+---
+
+TITLE      : BEVERAGE OR FOODSTUFF BIODEGRADABLE CAPSULE WITH VAULTED DESIGN
+PATENT     : WO2026244296A1  [WO]  PENDING
+ASSIGNEE   : ECOINNO H K LTD [CN]; ECOINNO (H.K.) LIMITED
+INVENTORS  : CHANG YIU-WEN [CN]; CHANG, Yiu-Wen
+FILED      : 2025-11-19   PUB: 2026-11-26
+IPC        : B65D
+SCORE      : 88
+LINK       : https://worldwide.espacenet.com/patent/search?q=WO2026244296A1
+ABSTRACT   : A biodegradable capsule (10) comprises a body (92) comprising of at least a portion of bottom wall (88) being convex. The capsule also includes a sidewall (84), a round wall region (86) connecting the at least a portion of the bottom wall and the sidewall. Further, the capsule includes a flange (82) disposed at a distal end of the sidewall away from the bottom wall and a rim (80).
+
+---
+
+TITLE      : A METHOD FOR USING COLORANTS OBTAINED FROM TULIP PETALS IN pH-SENSITIVE SMART FILMS
+PATENT     : WO2026245913A1  [WO]  PENDING
+ASSIGNEE   : TEKIRDAG NAMIK KEMAL UENIVERSITESI REKTOERLUEGUE [TR]; TEKİRDAĞ NAMIK KEMAL ÜNİVERSİTESİ REKTÖRLÜĞÜ
+INVENTORS  : GÜMÜŞ TUNCAY [TR]; ALTAN KAMER DENIZ DAMLA [TR]; GÜMÜŞ, Tuncay et al.
+FILED      : 2026-05-13   PUB: 2026-11-26
+IPC        : C08J, C08L, C09B
+SCORE      : 88
+LINK       : https://worldwide.espacenet.com/patent/search?q=WO2026245913A1
+ABSTRACT   : The invention relates to a method developed for the use of colorants obtained from tulip petals in pH-sensitive smart films in the fields of food packaging, sustainable material production, and utilization of agricultural wastes.
+
+---
+
+TITLE      : CHIP PACKAGING STRUCTURE AND MANUFACTURING METHOD THEREFOR, AND ELECTRONIC DEVICE
+PATENT     : WO2026243092A1  [WO]  PENDING
+ASSIGNEE   : HUAWEI TECH CO LTD [CN]; 华为技术有限公司
+INVENTORS  : ZHOU TIANSHEN [CN]; CHIANG SHANGHSUAN [CN]; ZHAO NAN [CN] et al.
+FILED      : 2026-05-20   PUB: 2026-11-26
+IPC        : H10W
+SCORE      : 88
+LINK       : https://worldwide.espacenet.com/patent/search?q=WO2026243092A1
+ABSTRACT   : The present application relates to the field of chip packaging. Provided are a chip packaging structure and a manufacturing method therefor, and an electronic device. The packaging structure comprises an interposer and a chip stack structure disposed on the interposer. The interposer comprises at least one embedded chip, and a through silicon via is provided in the embedded chip. The chip stack structure comprises a plurality of first chips arranged in a stacked manner. Active surfaces of the pl
+
+---
+
+TITLE      : PACKAGE CONTAINING PAPADUM PROTEIN SNACK AND METHODS FOR PREPARING AND PACKAGING PAPADUM CHIPS OR PLANT-BASED CHIPS
+PATENT     : WO2026246208A1  [WO]  PENDING
+ASSIGNEE   : SUTHANTHIRAN KRISHNAN [US]; SUTHANTHIRAN, Krishnan
+INVENTORS  : SUTHANTHIRAN KRISHNAN [US]; SUTHANTHIRAN, Krishnan
+FILED      : 2026-05-13   PUB: 2026-11-26
+IPC        : A23L, B65B
+SCORE      : 88
+LINK       : https://worldwide.espacenet.com/patent/search?q=WO2026246208A1
+ABSTRACT   : The present disclosure relates to methods of packaging pre-cooked shelf-stable vegetable protein papadum snack food into a container. The container of papadum chips or plant-based chips can include a sealed bag of flexible material containing a plurality of pre-cooked papadum chips or pre-cooked plant-based chips, each papadum chip or plant-based chip including a cooked papadum chip or plant-based chip surrounded by an inert gas atmosphere such as nitrogen or in a vacuum in the container. The fl
+
+---
+
+TITLE      : BEVERAGE SUPPLY SYSTEM
+PATENT     : WO2026245007A1  [WO]  PENDING
+ASSIGNEE   : ASAHI GROUP HOLDINGS LTD [JP]; アサヒグループホールディングス株式会社
+INVENTORS  : KITANO JUNICHI [JP]; SHIMIZU KEN [JP]; KUSUNOKI KENJI [JP] et al.
+FILED      : 2026-04-06   PUB: 2026-11-26
+IPC        : B67D
+SCORE      : 88
+LINK       : https://worldwide.espacenet.com/patent/search?q=WO2026245007A1
+ABSTRACT   : This beverage supply system comprises: a beverage tank for supplying a beverage; an opening/closing head that is attached to the beverage tank and is capable of switching between a closed state and an open state of the beverage tank; a first flow path for delivering the beverage from the beverage tank when the opening/closing head is in the closed state; a second flow path for delivering, to a pouring port, the beverage delivered to the first flow path; a third flow path for discharging the beve
+
+---
+
+TITLE      : BEVERAGE INFUSER
+PATENT     : US20260372543A1  [US]  PENDING
+ASSIGNEE   : SUTHERLAND TIMOTHY F [US]; WIPFLER LIAM DAVID [US]; Sutherland Timothy F. et al.
+INVENTORS  : SUTHERLAND TIMOTHY F [US]; WIPFLER LIAM DAVID [US]; Sutherland, Timothy F. et al.
+FILED      : 2026-05-21   PUB: 2026-11-26
+IPC        : A47G
+SCORE      : 88
+LINK       : https://worldwide.espacenet.com/patent/search?q=US20260372543A1
+ABSTRACT   : [0000]    A beverage infuser has a perforated paddle with an interior infusion chamber, a neck extending from the paddle, and an elongated handle attached to the neck. The infusion chamber is pre-filled with a measured amount of a beverage mix. The infuser has a generally spoon-like form factor. The paddle cannot be opened by a user during normal use of the infuser.
+
+---
+
+TITLE      : BEVERAGE PREPARATION MACHINE AND BEVERAGE PREPARATION METHOD
+PATENT     : WO2026243839A1  [WO]  PENDING
+ASSIGNEE   : JURA ELEKTROAPPARATE AG [CH]; JURA ELEKTROAPPARATE AG
+INVENTORS  : SIMEON BELINDA [CH]; SIMEON, Belinda
+FILED      : 2026-05-19   PUB: 2026-11-26
+IPC        : A47J
+SCORE      : 88
+LINK       : https://worldwide.espacenet.com/patent/search?q=WO2026243839A1
+ABSTRACT   : In a beverage preparation machine (1), it is thus proposed according to the invention that a user interface (6) switches between a first operating state (18), in which a maintenance procedure is not required, and a second operating state (19), in which the maintenance procedure is recommended, depending on whether a selected beverage (10) has been chosen for preparation from a first beverage class (13) containing a predetermined ingredient (12) or from a second beverage class (14) not containing
+
+---
+
+TITLE      : FERMENTED BEVERAGE INFUSION COMPOSITIONS
+PATENT     : US20260372347A1  [US]  PENDING
+ASSIGNEE   : KHALIFA UNIV OF SCIENCE AND TECHNOLOGY [AE]; Khalifa University of Science and Technology
+INVENTORS  : BANAT FAWZI [AE]; SRIDHAR KANDI [AE]; MURUGAN JANAKI SENTHIL [AE] et al.
+FILED      : 2025-06-30   PUB: 2026-11-26
+IPC        : A23L
+SCORE      : 88
+LINK       : https://worldwide.espacenet.com/patent/search?q=US20260372347A1
+ABSTRACT   : [0000]    A method for making a beverage infusion composition comprising pulverized date seeds to produce date seed particles. Methods may further include inoculating the date seed particles with one or more bacteria to form an inoculated mixture, incubating the inoculated mixture to make a beverage infusion composition, and using germinated date seeds prior to pulverizing. Pulverized date seeds may provide increased levels of antioxidants, dietary fiber, and essential minerals in infused bevera
+
+---
+
+TITLE      : ALCOHOLIC BEVERAGE, METHOD FOR PRODUCING ALCOHOLIC BEVERAGE, AND METHOD FOR IMPROVING FLAVOR OF ALCOHOLIC BEVERAGE
+PATENT     : WO2026245272A1  [WO]  PENDING
+ASSIGNEE   : SUNTORY HOLDINGS LTD [JP]; サントリーホールディングス株式会社
+INVENTORS  : SAKAI MASASHI [JP]; KONNO AYA [JP]; YAMAGUCHI YUTAKA [JP] et al.
+FILED      : 2026-05-18   PUB: 2026-11-26
+IPC        : C12C, C12G
+SCORE      : 88
+LINK       : https://worldwide.espacenet.com/patent/search?q=WO2026245272A1
+ABSTRACT   : This alcoholic beverage has a pyroglutamic acid content of 60-230 ppm by mass, wherein X calculated by formula (1) is 7.0% or more. Formula (1): X (unit: %) = apparent final attenuation (LA) (unit: %) - apparent attenuation (AA) (unit: %)
+
+---
+
+TITLE      : CONNECTION SYSTEM FOR BEVERAGE HOLDERS
+PATENT     : US20260372485A1  [US]  PENDING
+ASSIGNEE   : WOLFINBARGER RYAN [US]; STUEMKE CHAD [US]; Wolfinbarger Ryan et al.
+INVENTORS  : WOLFINBARGER RYAN [US]; STUEMKE CHAD [US]; Wolfinbarger, Ryan et al.
+FILED      : 2026-04-11   PUB: 2026-11-26
+IPC        : A45F
+SCORE      : 88
+LINK       : https://worldwide.espacenet.com/patent/search?q=US20260372485A1
+ABSTRACT   : A connection system includes a female component having a body extending between an upper portion and a lower portion. A receiving channel located in a first side of the female component, the receiving channel extending downwardly from the upper portion toward the lower portion. A male component includes a body extending between an upper portion and a lower portion. The lower portion of the male component is configured to extend into the receiving channel of the female component. One of the male 
 
 ---
 
@@ -5720,162 +5912,6 @@ ABSTRACT   : The present disclosure relates to a food processor and a method for
 
 ---
 
-TITLE      : REUSABLE PET BOTTLE
-PATENT     : WO2026162728A1  [WO]  PENDING
-ASSIGNEE   : PETAINER LARGE CONTAINER IP LTD [GB]; PETAINER LARGE CONTAINER IP LIMITED
-INVENTORS  : JOYES MICHAEL PATRICK [GB]; JOYES, Michael Patrick
-FILED      : 2026-01-30   PUB: 2026-08-06
-IPC        : B65D
-SCORE      : 76
-LINK       : https://worldwide.espacenet.com/patent/search?q=WO2026162728A1
-ABSTRACT   : The invention provides a reusable polyethylene terephthalate (PET) bottle having a capacity of 500 mL and capable of withstanding at least eight pasteurisation cycles at 60°C. The bottle comprises a body portion and a base portion. The base portion defines a champagne base and extends 24 mm in a direction from a bottom of the bottle towards a top of the bottle. The base portion weighs at least 15 g and a thickness of the bottle at the bottom of the base portion is at least 2.3 mm.
-
----
-
-TITLE      : CALCIUM CARBONATE-BASED BIODEGRADABLE COMPOSITES AS AN ALTERNATIVE MATERIAL TO INDUSTRIAL PLASTICS
-PATENT     : WO2026165201A1  [WO]  PENDING
-ASSIGNEE   : UNIV OF SOUTHERN CALIFORNIA [US]; UNIVERSITY OF SOUTHERN CALIFORNIA
-INVENTORS  : CHUNG YOO EUN JI PAIGE [US]; CHUNG YOO, Eun Ji Paige
-FILED      : 2026-01-29   PUB: 2026-08-06
-IPC        : C08K, C09C
-SCORE      : 76
-LINK       : https://worldwide.espacenet.com/patent/search?q=WO2026165201A1
-ABSTRACT   : A biodegradable composition includes a cross-linked polyester matrix and a plurality of reinforcing particles dispersed within the matrix in a sufficient amount to enable degradation in marine environments while maintaining structural integrity during use. The reinforcing particles may include calcium-containing particles such as calcium carbonate or ground shell materials, and/or plant-derived particles such as bamboo, wood, rice, wheat, seaweed, or paper. The composition may further include a 
-
----
-
-TITLE      : METHOD FOR PRODUCING MICRO/NANOPLASTICS (MNPS) STANDARDS FROM POLYETHYLENE TEREPHTHALATE (PET)
-PATENT     : WO2026163168A1  [WO]  PENDING
-ASSIGNEE   : UNIV DEGLI STUDI DI MILANO BICOCCA [IT]; UNIVERSITA' DEGLI STUDI DI MILANO - BICOCCA
-INVENTORS  : PERI FRANCESCO [IT]; SHAIK MOHAMMED MONSOOR [IT]; PERI, Francesco et al.
-FILED      : 2026-02-02   PUB: 2026-08-06
-IPC        : C08G, C08J, G01N
-SCORE      : 76
-LINK       : https://worldwide.espacenet.com/patent/search?q=WO2026163168A1
-ABSTRACT   : The present invention relates to a method for producing micro/nanoplastics (MNPs) derived from polyethylene terephthalate (PET) comprising the steps of: a) mixing ethylene glycol and PET; b) adding a catalyst to the mixture obtained in step a); c) heating the mixture of step b); d) quenching the reaction after a time comprised between 2 and 5 hours, preferably by adding water. A further aspect relates to the MNPs produced by said method, which comprise oligomers with at least one terminal unit, 
-
----
-
-TITLE      : FOOD CONSUMPTION REMINDERS
-PATENT     : US20260229107A1  [US]  PENDING
-ASSIGNEE   : MEDTRONIC MINIMED INC [US]; Medtronic MiniMed, Inc.
-INVENTORS  : LINTEREUR LOUIS J [US]; LINTEREUR, Louis J.
-FILED      : 2026-01-29   PUB: 2026-08-06
-IPC        : G08B, G16H
-SCORE      : 76
-LINK       : https://worldwide.espacenet.com/patent/search?q=US20260229107A1
-ABSTRACT   : [0000]    Techniques for providing food consumption reminders are disclosed herein. In some embodiments, the techniques may involve receiving an indication that a patient is to consume a food item after a bolus of insulin is administered. The techniques may further involve determining a duration of time after delivery of the bolus at which the patient is to begin consumption of the food item. The techniques may further involve in response to determining the duration of time has elapsed, causing 
-
----
-
-TITLE      : APPARATUS FOR TREATING FOOD POWDER
-PATENT     : WO2026164127A1  [WO]  PENDING
-ASSIGNEE   : NISSHIN SEIFUN GROUP INC [JP]; 株式会社日清製粉グループ本社
-INVENTORS  : ANDO KOSUKE [JP]; KITAMURA SHOMA [JP]; ARAI MASAKI [JP] et al.
-FILED      : 2026-01-28   PUB: 2026-08-06
-IPC        : A21D, A23L, F26B
-SCORE      : 76
-LINK       : https://worldwide.espacenet.com/patent/search?q=WO2026164127A1
-ABSTRACT   : The present invention includes a microwave heating device that heats food powder; a conveyor that supplies the food powder to the microwave heating device and discharges the heated food powder from the microwave heating device; and a shaping unit that shapes the food powder supplied to the conveyor and conveyed to the microwave heating device. In the microwave heating device, microwave heating is performed so that the temperature of the food powder reaches a predetermined temperature.
-
----
-
-TITLE      : METHOD AND SYSTEM FOR ANALYZING QUALITY OF A FOOD ITEM
-PATENT     : US20260229048A1  [US]  PENDING
-ASSIGNEE   : NAGRAVISION SARL [CH]; NAGRAVISION SARL
-INVENTORS  : SAHOO BIBHUDANANDA [IN]; JOSEPH ALLWIN [IN]; RAVICHANDRAN SEENUVASAN [IN] et al.
-FILED      : 2026-01-27   PUB: 2026-08-06
-IPC        : G01N, G06V
-SCORE      : 76
-LINK       : https://worldwide.espacenet.com/patent/search?q=US20260229048A1
-ABSTRACT   : [0000]    A method and system of analyzing a food item comprise receiving, from a user device, sensor data relating to the food item including image data and measurement data including odor data, determining a food class of the food item from a plurality of food classes from the image data and by using a first trained machine learning model, MLM, determining a food quality indicator of the food item based on the measurement data and the determined food class, and transmitting the food class and 
-
----
-
-TITLE      : HYDROPHOBIC FOOD COATING COMPOSITION
-PATENT     : WO2026162009A1  [WO]  PENDING
-ASSIGNEE   : GRANOLIN SPA [CL]; GRANOLIN SPA
-INVENTORS  : TORRENT GONZÁLEZ FLAVIA ANDREA [CL]; BARRA OLIVA PABLA ANDREA [CL]; TORRENT GONZÁLEZ, Flavia Andrea et al.
-FILED      : 2026-01-29   PUB: 2026-08-06
-IPC        : A23B, A23L, A23P, B65D, C08L
-SCORE      : 76
-LINK       : https://worldwide.espacenet.com/patent/search?q=WO2026162009A1
-ABSTRACT   : The present invention relates to a hydrophobic food coating composition comprising an oil-in-water (O/W) emulsion system having the following components: at least one base polysaccharide, at least one base lipid, at least one plasticising agent, at least one stabilising agent and at least one non-ionic surfactant, and completing the volume of the emulsion with water.
-
----
-
-TITLE      : Cooking and Home Food Preservation Implement Storage Assembly
-PATENT     : US20260225767A1  [US]  PENDING
-ASSIGNEE   : BAKER JENNIFER [US]; Baker Jennifer
-INVENTORS  : BAKER JENNIFER [US]; Baker, Jennifer
-FILED      : 2025-02-03   PUB: 2026-08-06
-IPC        : B65D
-SCORE      : 76
-LINK       : https://worldwide.espacenet.com/patent/search?q=US20260225767A1
-ABSTRACT   : The invention listed herein relates to a portable, stackable storage container assembly for the storage, organization and sanitary containment of implements used for cooking and Home Food Preservation methods such as pressure canning, water bath canning, fermenting, pickling, salting, dehydrating, freezing, vacuum sealing and all other forms of cooking and Home Food Preservation methods. In one embodiment of the invention, the apparatus may consist of multiple storage containers. The storage con
-
----
-
-TITLE      : FOOD SUPPLEMENT AND PRODUCTION METHOD THEREOF EFFECTIVE ON COGNITIVE FUNCTIONS
-PATENT     : WO2026164586A1  [WO]  PENDING
-ASSIGNEE   : NISANTASI UNIV [TR]; NISANTASI UNIVERSITESI
-INVENTORS  : MUDUROGLU KIRMIZIBEKMEZ AYNUR [TR]; MUDUROGLU KIRMIZIBEKMEZ, Aynur
-FILED      : 2025-12-31   PUB: 2026-08-06
-IPC        : A23L, A23P, A61K
-SCORE      : 76
-LINK       : https://worldwide.espacenet.com/patent/search?q=WO2026164586A1
-ABSTRACT   : In particular, the present invention relates to a food supplement that prevents and/or eliminates the effects of cognitive impairment occurring in Alzheimer-like dementia types, prevents toxic effects by obtaining the same from natural materials, and reduces the risk of neurodegenerative diseases occurring and/or progressing with its antioxidant effect by using black carrots and chicory roots, and to the food supplement production method that enables the production of this food supplement.
-
----
-
-TITLE      : METHOD FOR MANUFACTURING PROCESSED MEAT FOOD OR PROCESSED SEAFOOD
-PATENT     : WO2026163544A1  [WO]  PENDING
-ASSIGNEE   : AJINOMOTO CO INC [JP]; 味の素株式会社
-INVENTORS  : MARUTA SOTA [JP]; GESHI KENJIRO [JP]; ABE TAKAAKI [JP] et al.
-FILED      : 2025-10-31   PUB: 2026-08-06
-IPC        : A23L
-SCORE      : 76
-LINK       : https://worldwide.espacenet.com/patent/search?q=WO2026163544A1
-ABSTRACT   : Provided is a method for manufacturing a processed meat food or processed seafood having preferable firmness and improved retention of moisture or juice. The method for manufacturing a processed meat food or processed seafood comprises adding, to a raw ingredient, at least one glycosyltransferase selected from the group consisting of branching enzymes and maltotriosyl transferase.
-
----
-
-TITLE      : WIRELESS FOOD TEMPERATURE PROBE WITH MOISTURE DETECTION FUNCTION
-PATENT     : US20260227244A1  [US]  PENDING
-ASSIGNEE   : SHENZHEN TOPOS SENSOR TECH CO LTD [CN]; Shenzhen TOPOS Sensor Technology Co., LTD.
-INVENTORS  : ZENG ZHAOTING [CN]; ZHANG HUI [CN]; ZENG, ZHAOTING et al.
-FILED      : 2026-03-31   PUB: 2026-08-06
-IPC        : G01K, G01N
-SCORE      : 76
-LINK       : https://worldwide.espacenet.com/patent/search?q=US20260227244A1
-ABSTRACT   : Provided is a wireless food temperature probe with moisture detection function, which includes a probe body and a circuit board component. The probe body includes a metal tip component, a metal tube component, and a first insulation connector. The metal tip component and the metal tube component are connected through the first insulation connector. The metal tip component is provided with a first temperature sensor for detecting an internal temperature of food and is electrically connected to th
-
----
-
-TITLE      : CONVEYOR SYSTEM AND METHOD FOR ARRANGING FOOD PRODUCTS
-PATENT     : WO2026162463A1  [WO]  PENDING
-ASSIGNEE   : SLEEGERS TECHNIEK B V [NL]; SLEEGERS TECHNIEK B.V.
-INVENTORS  : ROOSEN CAROLUS GODEFRIDUS PETRUS [NL]; VAN VALDEREN AARON KOENRAAD FRANK [NL]; ROOSEN, Carolus Godefridus Petrus et al.
-FILED      : 2026-01-27   PUB: 2026-08-06
-IPC        : B65G
-SCORE      : 76
-LINK       : https://worldwide.espacenet.com/patent/search?q=WO2026162463A1
-ABSTRACT   : The present invention relates to a conveyor system (1) for distributing food products (2) comprising an infeed unit (3) comprising an infeed belt (6), a distributor unit (4) downstream of the infeed unit (3) and an outfeed unit (5) downstream of the distributing unit (3). The distributing unit (3) comprises a distributor belt (7), a belt support (22) on which the distributor belt is arranged and a belt support drive (34) configured to move the respective belt support with the distributor belt in
-
----
-
-TITLE      : Brosse à dent SMART
-PATENT     : FR3171763A1  [FR]  PENDING
-ASSIGNEE   : BAHA KHADIDJA [FR]; BAHA Khadidja
-INVENTORS  : BAHA KHADIDJA [FR]; BAHA, Khadidja
-FILED      : 2025-02-05   PUB: 2026-08-07
-IPC        : A46B
-SCORE      : 76
-LINK       : https://worldwide.espacenet.com/patent/search?q=FR3171763A1
-ABSTRACT   : Si nous ne souvenons pas de la date du déballage de notre brosse à dent, nous risquons de continuer à l'utiliser au delà de la durée recommandée par les professionnels dentaires, à savoir, moins de 3 mois d'usage. Ce dispositif consiste à indiquer à l'usager la fin de vie de sa brosse à dent pour la changer. Une couleur présente sur l'une ou plusieurs parties de la brosse (les poils, la tête et/ou le manche) s'estompera à l'usage. Lorsque cette couleur disparaît ou laisse des résidus, l'usager d
-
----
-
 ============================================================
 DOMAIN: Procesos Avanzados Cervecería
 ============================================================
@@ -5989,41 +6025,5 @@ IPC        : A01K, A61B, B08B, G01N
 SCORE      : 76
 LINK       : https://worldwide.espacenet.com/patent/search?q=US20260232242A1
 ABSTRACT   : [0000]    A pet sanitation and waste management system designed for efficient waste collection and disposal. It features an inner housing with a pan, a grate support, and a removable grate. Waste flows to a drain, aided by a waste pump connected to a waste tube. A wash pump linked to a wash tube with nozzles dispenses antibacterial cleaning solution, flushing waste into a removable waste container. The system includes an outer housing with a guard and a button to activate the pumps. Wash and was
-
----
-
-TITLE      : ANHYDROUS SOLID UNIT DOSE COMPOSITIONS FOR PET-SAFE CLEANING AND ODOR NEUTRALIZATION
-PATENT     : US20260234516A1  [US]  PENDING
-ASSIGNEE   : PET PARENTS LLC [US]; Pet Parents, LLC
-INVENTORS  : ANDERSSEN BLAKE [US]; SPERLING MIKAELA [US]; KING JOSH [US] et al.
-FILED      : 2026-02-10   PUB: 2026-08-13
-IPC        : C11D
-SCORE      : 76
-LINK       : https://worldwide.espacenet.com/patent/search?q=US20260234516A1
-ABSTRACT   : Various implementations include an anhydrous solid unit dose composition for cleaning in pet environments. The composition includes a surfactant system including one or more mild solid surfactants. The composition includes a pH control system including a buffering agent. The composition includes a carrier. The composition is configured to be reconstituted with water at a point of use to form a ready-to-use solution. The ready-to-use solution has a pH of about 5.0 to about 8.0. The composition is
-
----
-
-TITLE      : Thermally-Sublimable Metallic Film Material
-PATENT     : US20260233542A1  [US]  PENDING
-ASSIGNEE   : CHANCE LINE IND CO LTD [TW]; CHANCE LINE INDUSTRIAL CO., LTD.
-INVENTORS  : YAO MING-HSIEN [TW]; YAO LING-CHING [TW]; YAO CHUN-HSIEN [TW] et al.
-FILED      : 2026-02-09   PUB: 2026-08-13
-IPC        : B41M, D06Q
-SCORE      : 76
-LINK       : https://worldwide.espacenet.com/patent/search?q=US20260233542A1
-ABSTRACT   : [0000]    A thermally-sublimable metallic film material comprises: a base layer, and an adhesive layer, a metal layer, and a polyethylene terephthalate (PET) layer disposed on the base layer. The metal layer is an inner layer of the film material and provides the film material with a metallic texture. The PET layer is an outer layer of the film material. A thermal-sublimation ink thermally sublimated to the film material bonds to the PET layer to form a thermal-sublimation pattern, the thermal-s
-
----
-
-TITLE      : UPCYCLING WASTE PLASTICS INTO CONSTRUCTION MATERIALS
-PATENT     : WO2026169641A1  [WO]  PENDING
-ASSIGNEE   : ARIZONA BOARD OF REGENTS ON BEHALF OF ARIZONA STATE UNIVERISTY [US]; ARIZONA BOARD OF REGENTS ON BEHALF OF ARIZONA STATE UNIVERISTY
-INVENTORS  : KHODADADI TIRKOLAEI HAMED [US]; SHAIKH MASUM [US]; KAVAZANJIAN JR [US] et al.
-FILED      : 2026-02-03   PUB: 2026-08-13
-IPC        : B29B, B29C, C04B
-SCORE      : 76
-LINK       : https://worldwide.espacenet.com/patent/search?q=WO2026169641A1
-ABSTRACT   : Systems and methods for upcycling plastic materials are disclosed. The methods comprise combining a plastic feedstock with one or more solid constituents and heating the mixture to soften, partially melt, or fully melt at least a portion of the plastic feedstock such that the plastic feedstock acts as a binder for the solid constituents. The resulting material is formed into structural or non-structural components by molding, pressing, injection, extrusion, in-situ placement, or combinations the
 
 ---
