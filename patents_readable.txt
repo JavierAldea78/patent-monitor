@@ -1,5 +1,5 @@
 PATENT MONITOR — TECH VIGILANCE R&D
-Last updated : 2026-11-30
+Last updated : 2026-12-07
 Total patents: 500
 
 ============================================================
@@ -1571,18 +1571,6 @@ ABSTRACT   : [0000]    Existing Equal Cost Multi-path (ECMP) grouping strategies
 
 ---
 
-TITLE      : Procédé de fabrication d’une balle de tennis par impression additive, et balle de tennis ainsi fabriquée
-PATENT     : FR3172004A1  [FR]  PENDING
-ASSIGNEE   : CHOURAQUI NOE [FR]; CHOURAQUI Noé
-INVENTORS  : CHOURAQUI NOÉ [FR]; CHOURAQUI, Noé
-FILED      : 2025-02-13   PUB: 2026-08-14
-IPC        : A63B
-SCORE      : 76
-LINK       : https://worldwide.espacenet.com/patent/search?q=FR3172004A1
-ABSTRACT   : La présente invention concerne un procédé de fabrication d’une balle de tennis par impression additive, comprenant les étapes suivantes :  a) Modélisation numérique de la balle avec une structure interne comprenant un remplissage gyroidal généré par un logiciel de tranchage 3D ;  b) Génération du G-code optimisant la répartition du matériau en fonction des contraintes mécaniques ;  c) Impression additive de la balle en un ou plusieurs éléments, en utilisant un matériau polymère flexible et résis
-
----
-
 ============================================================
 DOMAIN: Microencapsulación
 ============================================================
@@ -1768,6 +1756,66 @@ IPC        : B01J, C10L
 SCORE      : 100
 LINK       : https://worldwide.espacenet.com/patent/search?q=HRUM20250075U2
 ABSTRACT   : The present application relates to a chamber for the production of methane hydrates under laboratory conditions, which relates to the field of heat-pressure treatment of methane into a solid called methane hydrate. The chamber (17) consists of several components, namely control flasks (1), a cylindrical high-pressure connector with side elbows (2), a T-adapter (3) with a pressure gauge (18), a long connecting pipe (4), a short connecting pipe (5) with a pressure gauge (18), a check valve (6) and
+
+---
+
+TITLE      : ENVIRONMENTALLY FRIENDLY POROUS CARBON, PREPARATION METHOD AND APPLICATION THEREOF
+PATENT     : LU606641B1  [LU]  GRANTED
+ASSIGNEE   : ZHAOQING UNIV [CN]; ZHAOQING UNIVERSITY
+INVENTORS  : XIE CHUNSHENG [CN]; XIE Chunsheng
+FILED      : 2026-06-05   PUB: 2026-12-04
+IPC        : B01J, C01B, C02F
+SCORE      : 88
+LINK       : https://worldwide.espacenet.com/patent/search?q=LU606641B1
+ABSTRACT   : The present invention provides a sodium lignosulfonate-modified porous carbon, a preparation method and an application thereof, falling within the technical field of carbon materials and environmental adsorption. In the present invention, soluble starch is subjected to hydrothermal carbonization to prepare carbon microspheres, which are then mixed and ground with sodium lignosulfonate, followed by high-temperature calcination under a nitrogen atmosphere. A porous carbon is obtained after removin
+
+---
+
+TITLE      : Bottle Cap Structure
+PATENT     : US20260384115A1  [US]  PENDING
+ASSIGNEE   : WU LE HUA [US]; WU LE HUA
+INVENTORS  : WU LE HUA [US]; WU, LE HUA
+FILED      : 2025-05-29   PUB: 2026-12-03
+IPC        : B65D
+SCORE      : 88
+LINK       : https://worldwide.espacenet.com/patent/search?q=US20260384115A1
+ABSTRACT   : Provided is a bottle cap structure, relating to the design field of beverage bottle caps, consisting of a first cap body and a second cap body. The first cap body is provided with a connecting cavity connected to a bottle body, and a storage cavity with an open upper part and a closed lower part is formed in the connecting cavity. An upper part of the first cap body is connected with the second cap body capable of being opened and closed. The bottle cap structure adopts a two-cap structure. A st
+
+---
+
+TITLE      : METHOD FOR PRODUCING BEER TASTE BEVERAGE
+PATENT     : WO2026250560A1  [WO]  PENDING
+ASSIGNEE   : ASAHI BREWERIES LTD [JP]; アサヒビール株式会社
+INVENTORS  : NAGAI TAKAHIRO [JP]; BABA RYUEI [JP]; YUGETA HARUKI [JP] et al.
+FILED      : 2026-02-24   PUB: 2026-12-03
+IPC        : A23L, C12C, C12H
+SCORE      : 88
+LINK       : https://worldwide.espacenet.com/patent/search?q=WO2026250560A1
+ABSTRACT   : [Problem] To provide a method for producing a beverage in which fruit-like aroma is suppressed in a beer taste conk beverage and/or a beer taste beverage obtained by diluting the beer taste conk beverage even after a certain period of time has elapsed in a concentrated state of the beer taste conk beverage. [Solution] A method for producing a beer taste conk beverage includes: a step of concentrating a malt fermentation product until the true extract concentration is concentrated at least two-fo
+
+---
+
+TITLE      : BIOPOLYMER BASED SELF CROSSLINKING RESIN PLATFORM AND FUNCTIONAL PACKAGING APPLICATIONS THEREOF
+PATENT     : WO2026250231A2  [WO]  PENDING
+ASSIGNEE   : BHATTACHAR DEEPAK VARADARAJAN [IN]; BHATTACHAR, Deepak Varadarajan
+INVENTORS  : BHATTACHAR DEEPAK VARADARAJAN [IN]; BHATTACHAR, Deepak Varadarajan
+FILED      : 2026-05-26   PUB: 2026-12-03
+IPC        : 
+SCORE      : 88
+LINK       : https://worldwide.espacenet.com/patent/search?q=WO2026250231A2
+ABSTRACT   : The invention relates to a low temperature water and ethanol based method for producing a liquid phase functional biopolymer resin for biodegradable packaging applications A carrier phase comprising water and ethanol (101) is heated below 80°C (102), and the resin is formed by sequentially integrating a biopolymer matrix system (103, 201), a biodegradable network forming system (104, 202), a rheology modifier system (105, 204), a nano reinforcement system (106, 203), and a non fluorinated outer 
+
+---
+
+TITLE      : PROTECTIVE COVER FOR BEVERAGE VESSEL
+PATENT     : WO2026249739A1  [WO]  PENDING
+ASSIGNEE   : BEVGARDIEN LTD [GB]; BEVGARDIEN LTD
+INVENTORS  : ROWLEY GEORGE WILLIAM [GB]; ROWLEY, George William
+FILED      : 2026-06-01   PUB: 2026-12-03
+IPC        : B65D
+SCORE      : 88
+LINK       : https://worldwide.espacenet.com/patent/search?q=WO2026249739A1
+ABSTRACT   : A protective cover for a beverage vessel having a planar, flexible element configured for deployment over an opening or rim of a beverage vessel and having an exposed or upper surface and an application or lower surface, the application surface having one or more adhesive portions according to a pre-defined adhesive pattern for adhering the protective cover to the beverage vessel can be manufactured efficiently with minimal waste and using bespoke or off-the-shelf adhesive sheets and the protect
 
 ---
 
@@ -5977,53 +6025,5 @@ IPC        : C08G
 SCORE      : 88
 LINK       : https://worldwide.espacenet.com/patent/search?q=WO2026089410A1
 ABSTRACT   : The present invention relates to a crystalline polyester resin and a preparation method for same. The crystalline polyester resin has the degree of crystallization required for a molding process and/or a recycling process whilst experiencing minimal fusion during the preparation process, and thus can exhibit excellent productivity, moldability, and recyclability.
-
----
-
-TITLE      : Interactive Pet Training Robot
-PATENT     : US20260233409A1  [US]  PENDING
-ASSIGNEE   : MCDONALD MARY [US]; McDonald Mary
-INVENTORS  : MCDONALD MARY [US]; McDonald, Mary
-FILED      : 2025-02-11   PUB: 2026-08-13
-IPC        : A01K, B25J
-SCORE      : 76
-LINK       : https://worldwide.espacenet.com/patent/search?q=US20260233409A1
-ABSTRACT   : This invention is a pet training robot engineered to observe and modify animal behavior through interactive, real-time engagement. Featuring sophisticated sensors and customizable training protocols, the device increases the effectiveness of pet training by delivering consistent and adaptive reinforcement. This invention will revolutionize pet training by combining advanced technology with the familiar touch of an owner's voice, and positive reinforcement with immediate dispensation of treats, o
-
----
-
-TITLE      : PET/MRI CONTRAST AGENTS FOR IN VIVO QUANTIFICATION OF EXTRACELLULAR ACIDIFICATION
-PATENT     : US20260232848A1  [US]  PENDING
-ASSIGNEE   : EBERHARD KARLS UNIV TUEBINGEN MEDIZINISCHE FAKULTAET KOERPERSCHAFT DES OEFFENTLICHEN RECHTS [DE]; Eberhard Karls Universität Tübingen Medizinische Fakultät Körperschaft des öffentlichen Rechts
-INVENTORS  : MARTINS ANDRÉ FERREIRA [DE]; KRETSCHMER JAN [DE]; CHIAFFARELLI REMY [DE] et al.
-FILED      : 2025-02-07   PUB: 2026-08-13
-IPC        : A61K
-SCORE      : 76
-LINK       : https://worldwide.espacenet.com/patent/search?q=US20260232848A1
-ABSTRACT   : [0000]    The disclosure provided a composition for imaging, comprising a compound of the general formula (I), wherein X is <18>F, or <19>F; Y is independently selected from —(CH<2>)<n>—COOH or —(CH<2>)<n>—COO(CH<2>)<m>Y<1>, wherein n is 1, 2 or 3, m is 0, 1 or 2, and Y<1 >is C1 to C5 linear or branched alkyl; and Z is —Z<1>—NHSO<2>—Z<2>, Z<1 >is linear or branched C1 to C5 alkyl or alkenyl, and Z<2 >is substituted or unsubstituted alkyl, cyclyl or heterocyclyl; or a salt thereof; a Lanthanide c
-
----
-
-TITLE      : SYSTEMS, METHODS, AND DEVICES FOR SIMULTANEOUS PET-SPECT IMAGING
-PATENT     : US20260232283A1  [US]  PENDING
-ASSIGNEE   : WASHINGTON UNIV [US]; Washington University
-INVENTORS  : TAI YUAN-CHUAN [US]; CHEN YUNLAI [US]; AGGARWAL SAMARTH [US] et al.
-FILED      : 2026-02-06   PUB: 2026-08-13
-IPC        : A61B, G01T
-SCORE      : 76
-LINK       : https://worldwide.espacenet.com/patent/search?q=US20260232283A1
-ABSTRACT   : [0000]    A dual modality system for PET and SPECT includes a first detector module to detect gamma photons for SPECT imaging of a subject from a first position and to generate first output data in response to the detections, a second detector module to detect gamma photons from a second position opposite the first position and to generate second output data in response to the detection, and a computer device in communication with the first detector module and the second detector module. The com
-
----
-
-TITLE      : PET SANITATION AND WASTE MANAGEMENT SYSTEM
-PATENT     : US20260232242A1  [US]  PENDING
-ASSIGNEE   : BHASIN PANKAJ [US]; Bhasin Pankaj
-INVENTORS  : BHASIN PANKAJ [US]; Bhasin, Pankaj
-FILED      : 2026-02-09   PUB: 2026-08-13
-IPC        : A01K, A61B, B08B, G01N
-SCORE      : 76
-LINK       : https://worldwide.espacenet.com/patent/search?q=US20260232242A1
-ABSTRACT   : [0000]    A pet sanitation and waste management system designed for efficient waste collection and disposal. It features an inner housing with a pan, a grate support, and a removable grate. Waste flows to a drain, aided by a waste pump connected to a waste tube. A wash pump linked to a wash tube with nozzles dispenses antibacterial cleaning solution, flushing waste into a removable waste container. The system includes an outer housing with a guard and a button to activate the pumps. Wash and was
 
 ---
